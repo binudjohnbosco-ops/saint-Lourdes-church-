@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Lady of Lourdes Church | Punnai Nagar, Nagercoil</title>
+
+    <meta name="description"
+        content="Official website of Our Lady of Lourdes Church, Punnai Nagar, Nagercoil, Diocese of Kottar.">
+
+    <link rel="icon" href="./icon.png">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #101820;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --cream: #fffaf0;
+            --white: #ffffff;
+            --text: #333333;
+            --muted: #82745e;
+            --border: #e8dcc0;
+            --dark-gold: #a47a36;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--cream);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* NAVBAR */
+
+        .custom-navbar {
+            background: rgba(16, 24, 32, 0.97);
+            border-bottom: 1px solid rgba(214, 173, 101, 0.35);
+            padding: 12px 0;
+            z-index: 1000;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .navbar-brand img {
+            width: 45px;
+            height: 45px;
+            object-fit: contain;
+        }
+
+        .brand-name {
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .custom-navbar .nav-link {
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 500;
+            margin: 0 4px;
+            transition: 0.3s;
+        }
+
+        .custom-navbar .nav-link:hover,
+        .custom-navbar .nav-link.active {
+            color: var(--gold);
+        }
+
+        .navbar-toggler {
+            border: 1px solid var(--gold);
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 0 2px rgba(214, 173, 101, 0.25);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 88vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .hero-video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg,
+                    rgba(7, 12, 18, 0.82),
+                    rgba(7, 12, 18, 0.48),
+                    rgba(7, 12, 18, 0.82));
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 30px 18px;
+            max-width: 900px;
+        }
+
+        .hero-subtitle {
+            color: var(--light-gold);
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(32px, 6vw, 66px);
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.3;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-divider {
+            width: 100px;
+            height: 2px;
+            background: var(--gold);
+            margin: 25px auto;
+        }
+
+        .hero-content p {
+            color: #f5ead5;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 12px 30px;
+            background: var(--gold);
+            color: var(--navy);
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            background: var(--white);
+            color: var(--navy);
+            transform: translateY(-4px);
+        }
+
+        /* COMMON SECTION */
+
+        .section-padding {
+            padding: 75px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+        .section-heading span {
+            color: var(--dark-gold);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .section-heading h2 {
+            font-family: 'Cinzel', serif;
+            color: var(--navy);
+            font-size: clamp(25px, 4vw, 36px);
+            font-weight: 700;
+            margin-top: 10px;
+        }
+
+        .heading-line {
+            width: 65px;
+            height: 3px;
+            background: var(--gold);
+            margin: 17px auto 0;
+            border-radius: 5px;
+        }
+
+        /* WELCOME */
+
+        .welcome-section {
+            background: var(--cream);
+            text-align: center;
+        }
+
+        .welcome-text {
+            max-width: 850px;
+            margin: auto;
+            color: #665d50;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        /* PARISH BANNER */
+
+        .parish-banner {
+            position: relative;
+            padding: 65px 20px;
+            text-align: center;
+            background:
+                linear-gradient(rgba(16, 24, 32, 0.83), rgba(16, 24, 32, 0.87)),
+                url('./church bg.jpg') center/cover no-repeat;
+            overflow: hidden;
+        }
+
+        .parish-logo {
+            width: 105px;
+            height: 105px;
+            object-fit: contain;
+            padding: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.12);
+            border: 2px solid var(--gold);
+            box-shadow: 0 0 25px rgba(214, 173, 101, 0.35);
+            animation: floatLogo 4s ease-in-out infinite;
+        }
+
+        .parish-banner h2 {
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: clamp(23px, 4vw, 36px);
+            margin-top: 20px;
+        }
+
+        .parish-banner p {
+            color: #ffffff;
+            font-size: 13px;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+
+        @keyframes floatLogo {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* PARISH PROFILE */
+
+        .profile-section {
+            background: #f7f0e3;
+        }
+
+        .profile-card {
+            height: 100%;
+            padding: 27px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            box-shadow: 0 7px 22px rgba(16, 24, 32, 0.045);
+            transition: 0.35s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .profile-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gold);
+        }
+
+        .profile-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 14px 30px rgba(16, 24, 32, 0.10);
+        }
+
+        .profile-icon {
+            width: 43px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fbf1dc;
+            color: var(--dark-gold);
+            border-radius: 12px;
+            font-size: 21px;
+            margin-bottom: 17px;
+        }
+
+        .profile-card h3 {
+            color: var(--navy);
+            font-family: 'Cinzel', serif;
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .profile-card p {
+            color: #665d50;
+            font-size: 12px;
+            line-height: 1.9;
+            margin-bottom: 9px;
+        }
+
+        .profile-card strong {
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        .profile-card a {
+            color: var(--dark-gold);
+            font-weight: 600;
+            overflow-wrap: anywhere;
+        }
+
+        .profile-card a:hover {
+            color: var(--navy);
+            text-decoration: underline;
+        }
+
+        .profile-link {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 8px 15px;
+            border: 1px solid var(--gold);
+            border-radius: 25px;
+            color: var(--navy) !important;
+            font-size: 11px;
+            transition: 0.3s;
+        }
+
+        .profile-link:hover {
+            background: var(--gold);
+            text-decoration: none !important;
+        }
+
+        /* PARISH LIFE */
+
+        .parish-life {
+            background: var(--cream);
+        }
+
+        .life-card {
+            height: 100%;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .life-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 12px 25px rgba(16, 24, 32, 0.08);
+        }
+
+        .life-card .life-icon {
+            font-size: 32px;
+            margin-bottom: 14px;
+        }
+
+        .life-card h3 {
+            font-family: 'Cinzel', serif;
+            color: var(--navy);
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .life-card p {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        /* PARISH RESOURCES */
+
+        .resources-section {
+            background: var(--navy);
+        }
+
+        .resources-section .section-heading h2 {
+            color: var(--white);
+        }
+
+        .resources-section .section-heading span {
+            color: var(--light-gold);
+        }
+
+        .resource-card {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(214, 173, 101, 0.3);
+            border-radius: 12px;
+            color: var(--white);
+            transition: 0.3s;
+        }
+
+        .resource-card:hover {
+            background: rgba(214, 173, 101, 0.13);
+            border-color: var(--gold);
+            transform: translateY(-5px);
+            color: var(--white);
+        }
+
+        .resource-icon {
+            min-width: 43px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(214, 173, 101, 0.15);
+            border-radius: 12px;
+            font-size: 20px;
+        }
+
+        .resource-card h3 {
+            font-size: 14px;
+            color: var(--light-gold);
+            margin: 0 0 5px;
+            font-weight: 600;
+        }
+
+        .resource-card p {
+            font-size: 11px;
+            color: #d8d0c3;
+            margin: 0;
+        }
+
+        /* VISITOR INFORMATION */
+
+        .visitor-section {
+            background: #f7f0e3;
+        }
+
+        .visitor-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 28px;
+            height: 100%;
+        }
+
+        .visitor-card h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 17px;
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .visitor-card p {
+            font-size: 12px;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        .map-btn {
+            display: inline-block;
+            background: var(--navy);
+            color: var(--light-gold);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .map-btn:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* BIBLE QUOTE */
+
+        .quote-section {
+            background: linear-gradient(120deg, #101820, #263746);
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .quote-mark {
+            color: var(--gold);
+            font-family: Georgia, serif;
+            font-size: 55px;
+            line-height: 1;
+        }
+
+        .quote-section blockquote {
+            max-width: 780px;
+            margin: 10px auto;
+            color: var(--white);
+            font-family: 'Cinzel', serif;
+            font-size: clamp(18px, 3vw, 25px);
+            line-height: 1.7;
+        }
+
+        .quote-section p {
+            color: var(--light-gold);
+            font-size: 12px;
+            letter-spacing: 2px;
+            margin-top: 18px;
+        }
+
+        /* SPIRITUAL HIGHLIGHTS */
+
+        .spiritual-section {
+            background: var(--cream);
+        }
+
+        .spiritual-card {
+            padding: 30px 20px;
+            text-align: center;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .spiritual-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 28px rgba(16, 24, 32, 0.08);
+        }
+
+        .spiritual-card .spiritual-icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .spiritual-card h3 {
+            color: var(--navy);
+            font-family: 'Cinzel', serif;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .spiritual-card p {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* FOOTER */
+
+        .site-footer {
+            background: #0b1117;
+            color: #d8d0c3;
+            padding: 45px 0 18px;
+            border-top: 2px solid var(--gold);
+        }
+
+        .footer-brand {
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .footer-text {
+            font-size: 12px;
+            line-height: 1.9;
+            color: #c0b8aa;
+        }
+
+        .footer-heading {
+            color: var(--gold);
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 9px;
+        }
+
+        .footer-links a,
+        .footer-contact a {
+            color: #d8d0c3;
+            font-size: 11px;
+            transition: 0.3s;
+            overflow-wrap: anywhere;
+        }
+
+        .footer-links a:hover,
+        .footer-contact a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(214, 173, 101, 0.2);
+            margin-top: 30px;
+            padding-top: 17px;
+            text-align: center;
+            font-size: 10px;
+            color: #a99f8e;
+        }
+
+        /* SCROLL REVEAL */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 991px) {
+            .custom-navbar .nav-link {
+                padding: 10px 5px;
+            }
+
+            .brand-name {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section-padding {
+                padding: 55px 0;
+            }
+
+            .hero {
+                min-height: 75vh;
+            }
+
+            .hero-subtitle {
+                font-size: 10px;
+                letter-spacing: 2px;
+            }
+
+            .hero-content p {
+                font-size: 13px;
+            }
+
+            .parish-banner {
+                padding: 48px 15px;
+            }
+
+            .profile-card,
+            .visitor-card {
+                padding: 22px;
+            }
+
+            .footer-brand {
+                font-size: 15px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container-fluid px-lg-4">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="./og_logo-removebg-preview.png" alt="Church Logo">
+                <span class="brand-name">ST. LOURDES MARY CHURCH</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mass.html">Holy Mass</a></li>
+                    <li class="nav-item"><a class="nav-link" href="info.html">Information</a></li>
+                    <li class="nav-item"><a class="nav-link" href="anbiam.html">Anbiam</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pg.html">Photo Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="coir.html">Coir Group</a></li>
+                    <li class="nav-item"><a class="nav-link" href="loc.html">Location</a></li>
+                    <li class="nav-item"><a class="nav-link" href="org.html">organisations</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+
+        <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+            <source src="./church video.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-subtitle">Welcome to Our Parish</div>
+
+            <h1>Our Lady of Lourdes Church</h1>
+
+            <div class="hero-divider"></div>
+
+            <p>
+                A Home of Faith, Love, Prayer and Hope<br>
+                Punnai Nagar, Nagercoil
+            </p>
+
+            <a href="#welcome" class="hero-btn">Discover Our Parish</a>
+        </div>
+
+    </header>
+
+    <!-- WELCOME -->
+    <section class="welcome-section section-padding" id="welcome">
+        <div class="container reveal">
+
+            <div class="section-heading">
+                <span>Faith • Fellowship • Service</span>
+                <h2>Welcome to Our Parish</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <p class="welcome-text">
+                Welcome to the Church of Our Lady of Lourdes, Punnai Nagar.
+                We are a Roman Catholic parish community under the Diocese of Kottar,
+                united in faith and devotion to Our Blessed Mother.
+                Our parish strives to grow in prayer, fellowship, service and love,
+                following the teachings of Jesus Christ.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- PARISH BANNER -->
+    <section class="parish-banner">
+        <div class="container reveal">
+
+            <img src="./icon.png" alt="Our Lady of Lourdes Church Logo" class="parish-logo">
+
+            <h2>Church of Our Lady of Lourdes</h2>
+
+            <p>Our Patroness • Our Faith • Our Parish Family</p>
+
+        </div>
+    </section>
+
+    <!-- PARISH PROFILE -->
+    <section class="profile-section section-padding" id="profile">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>Know Our Community</span>
+                <h2>Parish Profile</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- IDENTITY -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="profile-card">
+
+                        <div class="profile-icon">⛪</div>
+
+                        <h3>Parish Identity</h3>
+
+                        <p><strong>Parish Name:</strong> Punnai Nagar</p>
+                        <p><strong>Patron Saint:</strong> Our Lady of Lourdes</p>
+                        <p><strong>Church:</strong> Church of Our Lady of Lourdes</p>
+                        <p><strong>Diocese:</strong> Diocese of Kottar</p>
+                        <p><strong>Sub Stations:</strong> None</p>
+
+
+
+                    </div>
+                </div>
+
+                <!-- OFFICE & CONTACT -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="profile-card">
+
+                        <div class="profile-icon">☎</div>
+
+                        <h3>Parish Office & Contact</h3>
+
+                        <p>
+                            <strong>Address:</strong><br>
+                            Rajakkamangalam Road, Punnai Nagar,
+                            Nagercoil, Kanyakumari District,
+                            Tamil Nadu – 629004, India.
+                        </p>
+
+                        <p>
+                            <strong>Office Hours:</strong><br>
+                            09:30 AM – 12:30 PM<br>
+                            02:00 PM – 05:00 PM
+                        </p>
+
+                        <p>
+                            <strong>Office:</strong>
+                            <a href="tel:+914652265518">04652 265518</a>
+                        </p>
+
+                        <p>
+                            <strong>Additional Contact:</strong>
+                            <a href="tel:+919894622047">98946 22047</a>
+                        </p>
+
+                        <p>
+                            <strong>Parish Priest Office:</strong>
+                            <a href="tel:+919486589086">94865 89086</a>
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:stlourdeschurchpunnainagar@gmail.com">
+                                stlourdeschurchpunnainagar@gmail.com
+                            </a>
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- PARISH LEADERSHIP -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="profile-card">
+
+                        <div class="profile-icon">✝</div>
+
+                        <h3>Parish Leadership</h3>
+
+                        <p><strong>Parish Priest:</strong><br>Fr. P. Devadhas</p>
+
+                        <p><strong>Appointment:</strong><br>From May 2026</p>
+
+
+
+                        <p>
+                            For the list of former parish priests and priests and
+                            nuns from the parish, please visit the parish
+                            information page.
+                        </p>
+
+                        <a href="info.html" class="profile-link">View Parish Information</a>
+
+                        <img src="./Screenshot_2026-11-28_041326-removebg-preview.png" alt="">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PARISH LIFE -->
+    <section class="parish-life section-padding">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>Our Community</span>
+                <h2>Parish Life & Facilities</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-sm-6 col-lg-3 reveal">
+                    <div class="life-card">
+                        <div class="life-icon">🕊️</div>
+                        <h3>St. Jude's Shrine</h3>
+                        <p>A place of prayer and devotion at Punnai Nagar.</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-3 reveal">
+                    <div class="life-card">
+                        <div class="life-icon">🙏</div>
+                        <h3>St. Devasahayam Grotto</h3>
+                        <p>A sacred place for prayer and spiritual reflection.</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-3 reveal">
+                    <div class="life-card">
+                        <div class="life-icon">⛪</div>
+                        <h3>Convent</h3>
+                        <p>Sisters of Servites, Punnai Nagar.</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-3 reveal">
+                    <div class="life-card">
+                        <div class="life-icon">🏫</div>
+                        <h3>Parish School</h3>
+                        <p>R.C. Primary School, Ramanputhoor.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PARISH RESOURCES -->
+    <section class="resources-section section-padding" id="resources">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>Explore Our Parish</span>
+                <h2>Parish Resources</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="mass.html" class="resource-card">
+                        <div class="resource-icon">🕯️</div>
+                        <div>
+                            <h3>Mass & Meeting Timings</h3>
+                            <p>View Holy Mass and parish schedules.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="history.html" class="resource-card">
+                        <div class="resource-icon">📜</div>
+                        <div>
+                            <h3>History of the Parish</h3>
+                            <p>Discover our parish's history and heritage.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="org.html" class="resource-card">
+                        <div class="resource-icon">🤝</div>
+                        <div>
+                            <h3>Associations & Lay Movements</h3>
+                            <p>Explore parish associations and organisations.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="anbiam.html" class="resource-card">
+                        <div class="resource-icon">👨‍👩‍👧‍👦</div>
+                        <div>
+                            <h3>Anbiam</h3>
+                            <p>Discover our parish neighbourhood communities.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="info.html" class="resource-card">
+                        <div class="resource-icon">✝️</div>
+                        <div>
+                            <h3>Priests & Nuns</h3>
+                            <p>Parish priests and religious from our parish.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="pg.html" class="resource-card">
+                        <div class="resource-icon">📸</div>
+                        <div>
+                            <h3>Photo Gallery</h3>
+                            <p>Explore moments from parish life and events.</p>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- VISITOR INFORMATION -->
+    <section class="visitor-section section-padding">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>Plan Your Visit</span>
+                <h2>Visit Our Parish</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 reveal">
+                    <div class="visitor-card">
+                        <h3>📍 Find Our Church</h3>
+
+                        <p>
+                            Our Lady of Lourdes Church is located at Punnai Nagar,
+                            along Rajakkamangalam Road, Nagercoil.
+                        </p>
+
+                        <a class="map-btn"
+                            href="https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Lourdes+Church+Punnai+Nagar+Nagercoil"
+                            target="_blank" rel="noopener">
+                            Get Directions →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="visitor-card">
+                        <h3>🕊️ A Place of Prayer</h3>
+
+                        <p>
+                            Parishioners and visitors are warmly welcome to join
+                            our community in worship, prayer and fellowship.
+                            Please check the Holy Mass page for the latest schedule.
+                        </p>
+
+                        <a href="mass.html" class="map-btn">View Mass Timings →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BIBLE QUOTE -->
+    <section class="quote-section">
+        <div class="container reveal">
+
+            <div class="quote-mark">“</div>
+
+            <blockquote>
+                For with God nothing shall be impossible.
+            </blockquote>
+
+            <p>LUKE 1:37</p>
+
+        </div>
+    </section>
+
+    <!-- SPIRITUAL HIGHLIGHTS -->
+    <section class="spiritual-section section-padding">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>Growing Together in Faith</span>
+                <h2>Our Spiritual Journey</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4 reveal">
+                    <div class="spiritual-card">
+                        <div class="spiritual-icon">🙏</div>
+                        <h3>Holy Prayers</h3>
+                        <p>
+                            Strengthening our relationship with God through
+                            prayer and worship.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <div class="spiritual-card">
+                        <div class="spiritual-icon">🕊️</div>
+                        <h3>Peace & Hope</h3>
+                        <p>
+                            Sharing the love of Christ and bringing hope
+                            to everyone in our community.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <div class="spiritual-card">
+                        <div class="spiritual-icon">🌹</div>
+                        <h3>Mother Mary</h3>
+                        <p>
+                            Following the example of Our Lady of Lourdes
+                            in faith, humility and devotion.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+                    <div class="footer-brand">Our Lady of Lourdes Church</div>
+
+                    <p class="footer-text">
+                        Punnai Nagar, Nagercoil, Kanyakumari District,
+                        Tamil Nadu – 629004, India.
+                    </p>
+
+                    <p class="footer-text">
+                        A parish community rooted in faith, prayer,
+                        fellowship and service.
+                    </p>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h4 class="footer-heading">Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="history.html">History</a></li>
+                        <li><a href="mass.html">Holy Mass</a></li>
+                        <li><a href="info.html">Information</a></li>
+                        <li><a href="org.html">Organisation</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-4">
+                    <h4 class="footer-heading">Contact</h4>
+
+                    <div class="footer-contact">
+                        <p class="footer-text">
+                            <a href="tel:+914652265518">04652 265518</a>
+                        </p>
+
+                        <p class="footer-text">
+                            <a href="mailto:stlourdeschurchpunnainagar@gmail.com">
+                                stlourdeschurchpunnainagar@gmail.com
+                            </a>
+                        </p>
+
+                        <p class="footer-text">
+                            <a href="https://lourdesannai.com/" target="_blank" rel="noopener">
+                                www.lourdesannai.com
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 Our Lady of Lourdes Church, Punnai Nagar. All Rights Reserved.
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- PAGE INTERACTIONS -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // Scroll reveal: one observer for all reveal elements
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
+
+            document.querySelectorAll(".reveal").forEach(element => {
+                revealObserver.observe(element);
+            });
+
+            // Close mobile navigation after selecting a link
+            const navbar = document.getElementById("mainNavbar");
+
+            document.querySelectorAll(".custom-navbar .nav-link").forEach(link => {
+                link.addEventListener("click", function () {
+                    if (navbar.classList.contains("show")) {
+                        bootstrap.Collapse.getOrCreateInstance(navbar).hide();
+                    }
+                });
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>
